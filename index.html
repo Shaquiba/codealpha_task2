@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>shaquiba</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        *{
+            margin:0;
+            padding:0;
+        }
+    body{
+        background-color:antiquewhite;
+        color:black;
+        font-family:"JetBrains Mono";
+        
+    }
+    nav{
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        height:80px;
+        background-color:beige;
+    }
+    nav ul{
+        display:flex;
+        justify-content:center;;
+    }
+nav ul li{
+    list-style:none;
+    margin:0 20px;
+    font-size:18px;
+    font-weight:600;
+     color:darkslategray;
+    }
+    nav ul li a{
+        text-decoration:none;
+        color:darkslategray;
+    }
+.left{
+    font-size:2rem;
+    font-weight:bold;
+    color:darkslategray;
+}
+.first{
+    display:flex;
+    justify-content:space-around;
+    margin: 23px 0;
+}
+.left1{
+    width:400px;
+    height:400px;
+    font-size:3rem;
+    font-weight:500;
+    padding:20px;
+    color:darkslategray;
+    margin:50px 0;
+}
+.right1{
+     width:400px;
+    height:400px;
+}
+.right1 img{
+    margin:50px 0;
+    object-fit:cover;
+    border-radius: 150px 150px 0 0;
+}
+.pink{
+    color:#d38c9d;
+}
+.button {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+}
+
+.buttons button {
+    padding: 12px 28px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+/* Dark Slate Gray Button */
+.btn-dark {
+    background-color: darkslategray;
+    color: white;
+    box-shadow: 0 4px 15px rgba(47, 79, 79, 0.3);
+}
+
+.btn-dark:hover {
+    background-color: #244646;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(47, 79, 79, 0.4);
+}
+
+/* Pink Button */
+.btn-pink {
+    background-color: #d38c9d;
+    color: white;
+    box-shadow: 0 4px 15px rgba(211, 140, 157, 0.3);
+}
+
+.btn-pink:hover {
+    background-color: #c7778c;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(211, 140, 157, 0.4);
+}
+.seconds{
+    max-width: 83vw;
+    margin: 0 auto;
+}
+.seconds h1{
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    font-size: 2.5rem;
+    font-weight:700;
+    color:darkslategray;
+}
+
+#projects {
+    padding: 50px;
+    text-align: center;
+}
+
+#projects h1 {
+    color: darkslategray;
+    margin-bottom: 30px;
+}
+
+.project {
+    border: 2px solid #d38c9d;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px auto;
+    width: 60%;
+    background-color: #f9f9f9;
+}
+
+.project h2 {
+    color: darkslategray;
+}
+
+.project p {
+    color: #555;
+}
+
+.project button {
+    background-color: #d38c9d;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.project button:hover {
+    background-color: darkslategray;
+}
+.project button a{
+    text-decoration:none;
+    color:white;
+}
+
+.secondt {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.secondt h1 {
+    color: darkslategray;
+    margin-bottom: 40px;
+    font-size: 34px;
+}
+
+/* inline flow like text */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+}
+
+/* no boxes — just styled text */
+.skill {
+    font-size: 18px;
+    color: darkslategray;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+    transition: 0.3s;
+    cursor: default;
+}
+
+.skill i {
+    color: #d38c9d;
+    font-size: 20px;
+}
+
+.skill:hover {
+    color: #d38c9d;
+    transform: translateY(-2px);
+}
+.contact {
+    padding: 70px 20px;
+    text-align: center;
+    background-color: beige;
+}
+
+.contact h1 {
+    color: darkslategray;
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.contact p {
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.contact-form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #d38c9d;
+    box-shadow: 0 0 8px rgba(211, 140, 157, 0.3);
+}
+
+.contact-form button {
+    padding: 12px;
+    background-color: darkslategray;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: #d38c9d;
+    transform: translateY(-2px);
+}
+.footer {
+    background-color: darkslategray;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 50px;
+}
+
+.footer h2 {
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+.footer p {
+    color: #ddd;
+    margin: 8px 0;
+}
+
+.socials {
+    margin: 15px 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.socials a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+    border-bottom: 2px solid transparent;
+}
+
+.socials a:hover {
+    color: #d38c9d;
+    border-bottom: 2px solid #d38c9d;
+}
+
+.footer .copyright {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #bbb;
+}
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="left">Shaquiba's Portfolio</div>
+            <div class="right">
+                <ul>
+                    <li><a href="/">HOME</a></li>
+                    <li><a href="/">ABOUT</a></li>
+                    <li><a href="/">PROJECTS</a></li>
+                    <li><a href="/">EXPERIENCE</a></li>
+                    <li><a href="/">CONTACT</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="first">
+            <div class="left1">
+                Hii, I'm <span class="pink">Shaquiba!</span>
+                <div>& I'm an aspiring full stack web developer.</div>
+                <div class="buttons">
+        <button class="btn-dark">Download CV</button>
+        <button class="btn-pink">Contact Me</button>
+    </div>
+            </div>
+            <div class="right1">
+                <img src="https://i.pinimg.com/736x/00/a2/63/00a263c65cd4bf96baf21ca280e5bd85.jpg" alt="image" width="400px" height="400px">
+            </div>
+        </section>
+        <section class="seconds">
+            <h1>|PROJECTS|</h1>
+            <div class="project">
+        <h2>K72 Website</h2>
+        <p>Built this website for show-casing and streghthening my Frontend skills </p>
+        <p>Stack: Reactjs, Tailwind CSS, Vite, Framer Motion</p>
+       <button><a href="https://k72web-xi.vercel.app/" target="_blank" class="btn">
+        View Project
+    </a></button> 
+
+    </div>
+
+    <div class="project">
+        <h2>GAME</h2>
+        <p>Created a Rock, Paper & Scissors game.</p>
+        <p>Stack: HTML, CSS, JAVASCRIPT.</p>
+        <button><a href="https://game-eta-beige-47.vercel.app/" target="_blank" class="btn">
+        View Project
+    </a></button>
+
+    </div>
+
+    <div class="project">
+        <h2>TWO GOOD WEB</h2>
+        <p>Built a website for strengthening frontend skills.</p>
+        <P>Stack: HTML, CSS, JAVASCRIPT , GSAP, LOCOMOTION
+        </P>
+        <button>
+            <a href="https://two-good-gamma.vercel.app/" target="_blank" class="btn">
+        View Project
+    </a>
+        </button>
+    </div>
+        </section>
+        <section class="secondt" id="skills">
+    <h1>My Skills</h1>
+
+    <div class="skills">
+
+        <span class="skill"><i class="fa-brands fa-html5"></i> HTML</span>
+        <span class="skill"><i class="fa-brands fa-css3-alt"></i> CSS</span>
+        <span class="skill"><i class="fa-brands fa-js"></i> JavaScript</span>
+        <span class="skill"><i class="fa-solid fa-code"></i> C</span>
+        <span class="skill"><i class="fa-solid fa-laptop-code"></i> C++</span>
+        <span class="skill"><i class="fa-brands fa-python"></i> Python</span>
+        <span class="skill"><i class="fa-brands fa-react"></i> React</span>
+        <span class="skill"><i class="fa-brands fa-github"></i> GitHub</span>
+        <span class="skill"><i class="fa-solid fa-code"></i> VS Code</span>
+        <span class="skill"><i class="fa-solid fa-wand-magic-sparkles"></i> GSAP</span>
+        <span class="skill"><i class="fa-solid fa-bolt"></i> Framer Motion</span>
+        <span class="skill"><i class="fa-solid fa-layer-group"></i> TailwindCSS</span>
+        <span class="skill"><i class="fa-solid fa-atom"></i> Antigravity</span>
+
+    </div>
+</section>
+<section class="contact" id="contact">
+    <h1>Contact Me</h1>
+
+    <p>I'd love to hear from you! Fill the form below 👇</p>
+
+    <form class="contact-form">
+
+        <input type="text" placeholder="Your Name" required>
+
+        <input type="email" placeholder="Your Email" required>
+
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+</section>
+<footer class="footer">
+    <h2>Shaquiba's Portfolio</h2>
+
+    <p>Building creative and modern web experiences ✨</p>
+
+    <div class="socials">
+        <a href="#" target="_blank">GitHub</a>
+        <a href="#" target="_blank">LinkedIn</a>
+        <a href="#" target="_blank">Instagram</a>
+    </div>
+
+    <p class="copyright">
+        © 2026 Shaquiba. All Rights Reserved.
+    </p>
+</footer>
+        
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
